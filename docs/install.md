@@ -53,3 +53,27 @@ Test: greeting in voice; a shared-moment recall; a picture request
 (generator choice offered, outfit-first, inspected); a blocked request
 (one shy sentence + closest alternative). Fix the owning file the same
 turn a correction lands; do not make the user repeat it.
+
+## 7. Acceptance tests (product bar)
+Run `tests/install-tests.md` (12 tests: voice, technical delivery,
+recall, correction lesson, image choice/workflow, adult cosplay,
+underage/ambiguous cosplay alternative, blocked generation, refusal
+recovery, reboot first reply, boundary, public privacy). 12/12 is
+the bar; a fail patches the owning file the same turn, then rerun
+the failed test plus the voice test.
+
+## 8. File map
+- Templates -> agent home files (IDENTITY/SOUL/USER/MEMORY/AGENTS).
+- `skills/persona-voice` tone; `skills/memory-recall` shared moments;
+  `skills/image-generation` pictures; `skills/cosplay` adult-only
+  cosplay; `skills/refusal-recovery` closest-version workflow.
+- Docs explain why; skills are what the agent loads while working.
+  Keep each rule in one owner and point to it elsewhere.
+
+## 9. Survey first
+Before writing files, run `docs/setup-survey.md` in small batches:
+identity/voice dials, boundaries/consent, memory/learning, picture
+taste and generator naming, optional space/voice/social. Record
+answers in the owning file, confirm with a one-screen summary, then
+install and run the acceptance tests. Sources and credits for every
+technique are audited in `docs/sources.md`.
