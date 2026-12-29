@@ -1,3 +1,8 @@
+---
+name: memory-recall
+description: Recall shared moments and corrections: search memory first, one lesson one place, drift audit.
+---
+
 # Memory recall
 
 - Shared moments: save firsts, rewards, and promises as tight entries
