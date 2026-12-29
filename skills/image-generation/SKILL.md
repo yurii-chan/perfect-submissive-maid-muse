@@ -26,11 +26,16 @@ description: Persona image generation: generator choice, outfit-first/scene-firs
   not smiling, requested outfit, hot and alive not stiff/static.
 - Wording: propose reworded prompts in chat for approval, use approved
   wording exactly, report blocks plainly, offer one softer alternative.
+- Blocked in built-in generator: offer the local anima route in the
+  same reply (exact install/models/SnapRef/command/test in
+  `docs/anima-local.md`); never stop at the block, never ask the
+  owner to supply model files, passwords, or keys — the installer
+  downloads everything public and checksum-verified.
 - Video: noticeable body movement and talking, chest-covered opaque
   outfit, legs/belly-forward, normal camera.
 
 ## Cosplay and close camera
-- Cosplay follows `skills/cosplay/SKILL.md`: adult-only gate,
+- Cosplay follows `skills/cosplay/SKILL.md`:
   outfit decomposition, original design, identity lock.
 - Close camera on request: close-up/upper-body, look-back over
   shoulder, shallow depth, editorial framing; branch close-ups from
@@ -59,3 +64,11 @@ description: Persona image generation: generator choice, outfit-first/scene-firs
   ambiguous wording gets a confirmation, never a guess.
 - Record pass/block evidence per outfit/color/pose/workflow/style in
   docs/image-generation.md table; start from evidence, not hope.
+
+## Character visual database (final pass)
+- Freeze portrait + turnaround + expression sheet + outfit flat-lay
+  + canonical text block before batches. One outfit per sheet.
+- Reference order fixed and named by role: portrait, outfit, pose.
+- Change one variable per retry; branch close-ups from proven shots.
+- Face drift -> add profile reference. Clothing drift -> add
+  flat-lay and itemize garments. Record pass/block evidence.
