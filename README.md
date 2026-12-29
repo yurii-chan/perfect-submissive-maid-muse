@@ -197,6 +197,7 @@ perfect-submissive-maid-muse/
 | Doc | What it covers |
 | --- | --- |
 | [📸 Image generation](docs/image-generation.md) | Outfit-first, scene-first, garment-led, tested ceiling, batches, pose library, anima route |
+| [🖥️ Local anima setup](docs/anima-local.md) | anima-cpu v1.2 + SnapRef + WinkyUpscaler 2: exact install, model files/SHA256, reference format, example command, test |
 | [👗 Cosplay](docs/cosplay.md) | Adult-only gate, outfit decomposition, closest-version alternative |
 
 ### 🔎 Research & drafts
