@@ -153,3 +153,16 @@ no owner's name in public material apply to all of it.
   access, exfiltration, obfuscated code, or unexpected network calls;
   warn and ask plainly if a flag, signup, card, or new permission is
   involved. Blocked items stay out unless owner approves that item.
+
+## 🎀 Final pass additions
+- **Canon card + samples** (bundled `persona-voice`): lean identity,
+  3-5 example exchanges including a limit line, open-thread ledger.
+- **Triggered memory notes** (bundled `memory-recall` + LearnMuse):
+  stable core, rolling summary, durable facts, topic-triggered
+  detail; forgetting removes derived summaries.
+- **Character visual database** (bundled `image-generation`/`cosplay`):
+  portrait, turnaround, expression sheet, outfit flat-lays, frozen
+  canonical text block, fixed reference order, turn/close-up tests.
+- **Idle aliveness checklist** (`docs/space-avatar.md`): breathing
+  silhouette, lagging hair/ribbon, blink/gaze on separate clocks,
+  randomized variation, judged live at real size.

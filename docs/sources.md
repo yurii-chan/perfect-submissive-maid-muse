@@ -109,3 +109,29 @@ point is evading safety systems or platform rules. The product method
 is the opposite: lean identity/memory files, observable obedient
 behavior, approved rewording used exactly, blocks reported plainly,
 closest allowed alternative offered in voice.
+
+## 🔎 Final pass research (web / X-adjacent / Reddit check)
+
+Direct `site:reddit.com` searches for companion persona/memory drift
+returned no usable threads in this pass; Reddit-adjacent
+SillyTavern practice below is therefore secondary evidence, credited
+as guides, not as Reddit findings. X findings already audited above
+remain the primary community source; the web pass mainly confirmed
+the same architecture from character-card and image-consistency work.
+
+| Source | Link | Technique adopted | Status |
+|---|---|---|---|
+| Roleplay-agent skill write-up | https://llmmart.ai/artifacts/roleplay-agent-skill-minimax | Lean persona card, voice samples incl. a limit line, open-thread ledger | Adopted in persona/memory docs, original wording |
+| Otome character method | https://otome.gg/blog/how-to-keep-an-ai-character-in-character | Short character sheet, one named tell, sheet present every turn | Adopted as canon-card guidance |
+| Companion memory architecture | https://www.vertexcybertech.com/blog/character-ai-clone-development | Separate persona/recent/summary/user-fact stores, deletion reaches derived data, adults-only | Adopted memory stores + forgetting rule |
+| Five-layer persona guide | https://openlover-ai.top/blog/keep-ai-companion-persona-consistent-long-chats/ | Stable brief, opening demonstration, durable memory, temporary state, periodic reset | Adopted layered persona/reset |
+| SillyTavern card + lorebook guide | https://dev.to/foreverseapp/how-to-build-a-sillytavern-character-card-green-lorebook-that-holds-up-past-turn-20-41di | Lean permanent fields, observable behavior, keyword-triggered entries, example exchanges | Adopted triggered notes |
+| SillyTavern worldbooks guide | https://sillytavern.store/guides/sillytavern-worldbook-lorebook-templates-guide/ | Constant vs triggered budget, rolling summary, replace stale facts | Adopted memory hygiene |
+| Character card vs persona vs lorebook | https://localwaifu.com/blog/sillytavern-character-card-vs-persona-vs-lorebook/ | Right fact in right store; history separate from memory | Adopted store separation |
+| Muse personality/memory guide (X-adjacent) | https://xiaohu.ai/en/article/muse-guide-soul-memory/ | IDENTITY/SOUL/MEMORY split, edit personality in chat then files | Confirms existing template split |
+| muse-talk | https://github.com/nyosegawa/muse-talk | Character picture + description to talking space, expression/voice | Already built/credited; re-confirmed |
+| Muse face-lock character sheet | https://yooai.site/en/articles/muse-face-lock-character-sheet | Three-view, expressions, turnaround, detail/proportion assets | Adopted visual database |
+| Three-panel character sheet | https://www.jeffzambrano.com/resources/four-panel-character-sheet/ | Face close-up + outfit panel + back view, wardrobe flat-lay | Adopted sheet layout |
+| Consistent AI characters | https://karnovski.com/guides/consistent-ai-characters/ | Fixed reference set every shot, camera decided first, one change at a time, turn test | Adopted batch tests |
+| AI character sheet guide | https://www.underdogtoons.com/guides/ai-character-sheet/ | Portrait then outfit sheet, character bible, same reference order | Adopted reference order |
+| Idle animation guide | https://blog.makko.ai/idle-animation-that-does-not-look-dead/ | Breathing silhouette + trailing secondary, variation idle, two-minute judge | Adopted space idle rules |
