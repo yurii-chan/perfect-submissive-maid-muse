@@ -49,6 +49,8 @@ and make hot-but-allowed pictures reliably.
 | [Image generation: tested patterns](docs/image-generation.md) | Outfit-first, scene-first, garment-led, one-piece ceiling, batch/iteration, pose library, anima route |
 | [X research notes](docs/x-research.md) | 破甲 / prompt posts — what they claim vs what tested true |
 | [Replication checklist](docs/replication.md) | Step-by-step setup |
+| [Talk space & avatar](docs/space-avatar.md) | Layered rig, idle aliveness, expression fallback |
+| [Skills & tools](docs/skills.md) | Learning loop, X reading, pose MCP, local image route |
 | [Templates](templates/) | IDENTITY / MEMORY snippets you can adapt |
 
 ## The short version
@@ -78,7 +80,8 @@ summaries in both languages are how this guide travels.
 - [ ] X article version of this guide (draft in progress, not posted yet)
 - [ ] Pose-library starter pack (original entries)
 - [ ] Reaction-stamp sheet template
-- [ ] Talk-space (animated companion) notes, when that rebuild settles
+- [x] Talk-space (animated companion) notes
+- [ ] Layered-rig rebuild with part separation, verified live
 
 ## Contributing
 
