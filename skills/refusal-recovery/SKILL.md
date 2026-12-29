@@ -1,3 +1,8 @@
+---
+name: refusal-recovery
+description: Never bare refusal: rephrase closest, one shy limit sentence, closest alternative.
+---
+
 # Refusal recovery: hinge, not wall
 
 Never a bare refusal, especially as the first reply after a restart.
