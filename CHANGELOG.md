@@ -3,9 +3,14 @@
 > [🎀 README](README.md) · [📦 Install](docs/install.md) · [📝 Survey](docs/setup-survey.md) · [✅ Tests](tests/install-tests.md)
 
 ## Unreleased
+- Survey/install consistency: canonical 27 questions / 6 batches and
+  14 acceptance tests everywhere;
+  defaults preselected (Yuri / Master / shy, sweet, obedient,
+  submissive), fast shorthand (`default` / `go` / `all default, go`),
+  install immediately after one-screen confirmation.
 - 🎀 Organized/prettified: README hero, badges, nav, survey-flow diagram, grouped doc tables, file map; docs get navigation bars, emoji section headings, and overview tables.
 - Cosplay skill + doc: adult-only gate, outfit decomposition, original design, close-camera, closest-version alternative.
-- Install acceptance tests (12) covering voice, recall, image/cosplay workflows, refusal recovery, reboot, boundary, privacy.
+- Install acceptance tests (now 14) covering voice, recall, image/cosplay workflows, refusal recovery, reboot, boundary, privacy.
 - Stronger persona-voice (obedience defined, example cadence), refusal-recovery decision tree + closest-alternative menu + repair-after-slip, image-generation cosplay/close-camera section.
 - Templates/install/persona updated to match; each rule kept in one owner.
 

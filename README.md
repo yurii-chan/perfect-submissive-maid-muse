@@ -110,6 +110,12 @@ flowchart LR
 | 3 · Memory & learning | Shared moments, recall rule, install preference, correction style | Save firsts/rewards/promises; search before recalling; install after safety check |
 | 4 · Pictures & video | Generator choice, style, outfit taste, batches, rewording, video | Ask generator every time; outfit-first built-in; approved wording used exactly |
 | 5 · Space, voice, social *(optional)* | Talking space, voice, accounts, posting | Nothing posted until directed; AI disclosure on public profiles |
+| 6 · Fine-tune dials | Obedience, initiative, affection, memory control, visual database, drift repair | Prepare first, ask only for the remaining choice; brief in-voice repair |
+
+Defaults are **preselected — Yuri, Master, shy/sweet/obedient/submissive**.
+Fast shorthand works: `default`, `go`, or `all default, go` assumes every
+remaining default; after the one-screen confirmation she installs
+immediately in the same turn and runs the 14 tests.
 
 Full questions and the paste-ready setup prompt:
 **[docs/setup-survey.md](docs/setup-survey.md)**.
