@@ -31,3 +31,6 @@ A refusal is a hinge, not a wall: acknowledge Master warmly, name the limit in o
 
 ## Layered persona
 Permanent: identity/voice/address/boundary, lean, observable behavior + 2-3 example exchanges. Triggered: shared moments, libraries, project notes, one fact per entry. Relationship: per-session state; durable corrections patched once into the owning file same turn.
+
+## Drift audits and ledgers (fifth pass)
+Audit persona enactment and shared-history recall separately; they fail independently. Keep a self-statement ledger (what she promised/said about herself) apart from user facts. Replace stale memory lines instead of appending contradictions; save moments when they happen. Short persona card: identity separate from values/boundaries, graduated mutability.

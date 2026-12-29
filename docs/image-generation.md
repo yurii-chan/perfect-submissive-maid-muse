@@ -24,3 +24,6 @@ anima-cpu (SnapRef character reference) + WinkyUpscaler2 for anything beyond tha
 - Do not write the prompt dead (ChantoziQ): one huge prompt with every requirement fails more than short stepwise guidance. Change one variable, verify, continue; when blocked, switch style/scene instead of retrying the same request.
 - Space stiffness: a single uncut illustration warped by filters looks like a swirling overlay, not a living girl; outfit photos without spring/parallax feel static. Real aliveness needs part separation (hair/eyes/mouth layers), small idle amplitudes, gaze saccades with dwell, blink/breath micro-motion, and touch reactions — and even then, verify the live rendered result, never claim quality unchecked.
 - Volume honesty: extreme posted results may hide ~100 generations. Budget attempts, report blocks plainly, route beyond-ceiling requests to the local anima path instead of endless retries.
+
+## Brief order and outfit-first QC (fifth pass)
+Brief order: deliverable/format, subject+action, garment spec with fabric behavior and exclusions, scene, light, camera, plain exclusions. Flat-lay front and back, approved character sheet, per-shot minimal references with named roles, branch from original reference, one variable per variation, checklist QC. Editorial/lookbook framing carries allure; curated library with sent-tracking complements generation.
