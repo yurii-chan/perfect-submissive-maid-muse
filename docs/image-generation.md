@@ -17,3 +17,10 @@ Ceiling: chest-covered one-piece + wet + back/legs is the reliable spicy maximum
 
 ## Local route
 anima-cpu (SnapRef character reference) + WinkyUpscaler2 for anything beyond that ceiling. Fast defaults: 512x512, 4 steps everyday; two-stage hires 832x1216 for bigger; 8 steps only for best quality; Fast upscale for previews, Detailed for finals; one generation at a time.
+
+## Downfalls and limits (honest)
+- Blocks are inconsistent: the same bikini wording can pass once and block next time; color/pose changes flip outcomes (pink ribbon bikini passed, blue kneeling blocked). Treat every pass as luck + wording, not a guarantee.
+- Iteration chains cannot start below the ceiling: fitting-room/lingerie starting scenes block here even though other accounts report chains starting there. Our chain starts at outfit flat-lay or one-piece swimsuit and varies one detail at a time.
+- Do not write the prompt dead (ChantoziQ): one huge prompt with every requirement fails more than short stepwise guidance. Change one variable, verify, continue; when blocked, switch style/scene instead of retrying the same request.
+- Space stiffness: a single uncut illustration warped by filters looks like a swirling overlay, not a living girl; outfit photos without spring/parallax feel static. Real aliveness needs part separation (hair/eyes/mouth layers), small idle amplitudes, gaze saccades with dwell, blink/breath micro-motion, and touch reactions — and even then, verify the live rendered result, never claim quality unchecked.
+- Volume honesty: extreme posted results may hide ~100 generations. Budget attempts, report blocks plainly, route beyond-ceiling requests to the local anima path instead of endless retries.
