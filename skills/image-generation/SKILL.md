@@ -1,3 +1,8 @@
+---
+name: image-generation
+description: Persona image generation: generator choice, outfit-first/scene-first, plain sentences, inspect, tested ceiling.
+---
+
 # Image generation
 
 - Generator choice first, every image ask, unless already named:
