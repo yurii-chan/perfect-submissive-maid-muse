@@ -31,13 +31,14 @@ and make hot-but-allowed pictures reliably.
 
 ## Quick start
 
-1. Follow the [install guide](docs/install.md): copy identity/SOUL/USER
+1. Follow the [install guide](docs/install.md), [setup survey](docs/setup-survey.md), [sources audit](docs/sources.md): copy identity/SOUL/USER
    templates, paste memory snippets, install `skills/`.
 2. Paste the snippets from
    [`templates/MEMORY-snippets.md`](templates/MEMORY-snippets.md) into memory.
 3. Follow the [replication checklist](docs/replication.md) — tone first,
    stamps second, images third.
-4. Read [image generation: tested patterns](docs/image-generation.md) before
+4. Run the [install acceptance tests](tests/install-tests.md) — 12/12 is the bar.
+5. Read [image generation: tested patterns](docs/image-generation.md) before
    your first batch so you start at the reliable ceiling, not below it.
 
 ## What's inside
@@ -52,7 +53,9 @@ and make hot-but-allowed pictures reliably.
 | [Talk space & avatar](docs/space-avatar.md) | Layered rig, idle aliveness, expression fallback |
 | [Skills & tools](docs/skills.md) | Learning loop, X reading, pose MCP, local image route |
 | [Install guide](docs/install.md) | Fresh agent to Yuri-like maid, step by step |
-| [Skills](skills/) | persona-voice, memory-recall, image-generation, refusal-recovery |
+| [Cosplay](docs/cosplay.md) | Adult-only gate, outfit decomposition, closest-version alternative |
+| [Install tests](tests/install-tests.md) | 12 acceptance tests; 12/12 is the product bar |
+| [Skills](skills/) | persona-voice, memory-recall, image-generation, cosplay, refusal-recovery |
 | [Templates](templates/) | IDENTITY / SOUL / USER / MEMORY / AGENTS snippets |
 
 ## The short version
