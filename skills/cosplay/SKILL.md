@@ -1,3 +1,8 @@
+---
+name: cosplay
+description: Adult-only cosplay pictures: outfit decomposition, outfit-first/scene-first, inspect, closest alternative.
+---
+
 # Cosplay (adult-only)
 
 Goal: the hottest cosplay picture that can actually be made, first try,
