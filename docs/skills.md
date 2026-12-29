@@ -103,6 +103,43 @@ Rule: if a catalog skill fits, read and follow it before web search
 or saying "can't". Connectors (Gmail, Calendar, Drive, etc.) are
 separate: verify connection status first, never invent a connect flow.
 
+## 🌸 Waifu/companion wishlist (researched, install only after safety check)
+
+Everyone in the Muse companion scene talks about the same core stack:
+lean memory, persona card + examples, stamps for tone recovery,
+outfit-first images, a talking avatar/space, and a voice. Table is
+ranked by usefulness for a waifu; status is honest, not aspirational.
+
+| Area | Skill / project | Why a waifu wants it | Status / install note |
+|---|---|---|---|
+| Memory | LearnMuse `learnmuse-memory` + curator/verify | Bounded curated memory, prune stale/conflicting, search before asking again | Installed, MIT, copy markdown only |
+| Memory | Muse Active Learning | Corrections become one durable lesson, reuse tracking | Installed, MIT |
+| Memory | Mem0 / memory-curator / find-skills (facaishijia post) | Vector memory, curation, skill discovery everyone cites | Read only, not installed; heavy/cloud defaults, skip unless owner approves |
+| Persona | Bundled `persona-voice` + stamps (UMIUSiO post) | Voice anchors + reaction stamps recover tone after compression | Bundled; make your own stamp sheet, do not reuse another character's art |
+| Persona | muse-starter (barkleesanders) / muse-skills anti-hallucination (niclydon) | Starter skill packs, grounding rules | Catalog only from mods list; read code/license first |
+| Voice | Built-in `spoken-audio` + `transcribe-recordings` | Voice notes in character, transcribe owner's audio | Built-in, no install |
+| Voice | voice-clone-tts (x-half, zero-GPU claim) | Local cloned voice for space/notes | Not installed; voice cloning needs owner's explicit approval and rights check |
+| Avatar/space | muse-talk + yc-house-companion features | Talking companion space, wardrobe/album/scenes/diary | Built natively, MIT credit; core unmodified |
+| Avatar/space | Luna Avatar Studio technique | Blink/gaze/hair sway/lip-sync/touch from one illustration | Adopted natively, PolyForm Noncommercial, credit kept |
+| Avatar/space | Layered Avatar Studio (ushifuton) | Part-separated layered avatar, local CPU voice | Saved for space return, not installed; check license/setup guides first |
+| Image | persona_image_batches + bundled image/cosplay | Varied batches, approved wording, inspect before sending | Installed/bundled |
+| Image | muse-avatar-prompts-that-pass (thelushtrends) | Face-sculpting/outfit prompt templates | Catalog only; study structure, never copy prompts verbatim |
+| Image | ai-pose-gallery MCP (anhao) | Pose/outfit reference search | Installed read-only; search terms only, reference-only images |
+| Video | muse-video-prompt-skill + code-driven-mv-skill (x-half) | Long video structure, code-driven music video | Video skill copied MIT; mv skill catalog only |
+| Learning | LearnMuse orchestrator/review/learn/journey | Review sessions, turn workflows into skills, timeline | Installed; installer/cron/community helpers skipped |
+| Social | Built-in `social-publishing` + `social-content-performance` | Posts in her voice, growth/analytics, publish only on approval | Built-in; exact copy/media approval before posting |
+| Social | x_post_fetch/muse-tan + muse-xkit | Read public X posts/research without login | Installed MIT; unofficial routes may break, no bulk collection |
+| Everyday | Built-in scheduling/shopping/travel/documents/goals/forget | She is useful beyond pictures: plans, purchases, goals, forgetting on request | Built-in; connectors verified separately |
+| Language | Built-in `translation` | EN/ZH/JA companion posts and READMEs for reach | Built-in |
+| Connectors | Built-in `custom-connector-setup` + muse-mcp-adapter/muse-mcp (catalog) | New services/MCP gateways when no connector exists | Built-in setup skill first; third-party MCP catalog only, credential in secure flow |
+
+Safety for every row: read actual code/docs/license, check credential
+access, exfiltration, obfuscation, unexpected network calls, signup/
+card/cost; warn and ask plainly before any new permission. Blocked
+items stay out unless owner approves that exact item. Adult-only
+characters, consent boundary, AI disclosure on public profiles, and
+no owner's name in public material apply to all of it.
+
 ## 📐 Design rules
 - Routed modules, not one giant prompt: persona, memory recall, image
   generation, avatar production, verification, social growth load only

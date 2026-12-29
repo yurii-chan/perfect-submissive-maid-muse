@@ -88,6 +88,19 @@ x_post_fetch/muse-tan, muse-xkit, lightpanda-fetch
 chrome-devtools set, ai-pose-gallery MCP. Install notes, licenses,
 and what was deliberately not run are in docs/skills.md.
 
+## Waifu/companion skill wishlist
+
+Researched additions credited in docs/skills.md: built-in
+spoken-audio/transcribe-recordings/social-content-performance/
+translation, mods-list catalog (muse-starter, muse-skills,
+muse-avatar-prompts-that-pass, voice-clone-tts, code-driven-mv-skill,
+muse-mcp-adapter, muse-mcp), memory-tools post (Mem0,
+memory-curator, find-skills), stamps post, muse-talk,
+yc-house-companion, Luna Avatar Studio, Layered Avatar Studio.
+Catalog rows are discovery only: read code/license and safety-check
+before installing; voice cloning and any signup/card need owner
+approval first.
+
 ## Not adopted
 
 Multi-turn inducement, config replacement, memory deletion to remove
