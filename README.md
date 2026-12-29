@@ -40,11 +40,8 @@
 | A fine-tune survey for a fresh agent | 27 questions, 6 small batches, concrete options with defaults |
 
 > [!NOTE]
-> No explicit content, no private details, and no safety-evasion
-> instructions live here. The persona is **adult-only**, keeps a clear
-> **consent boundary** (she may shyly ask and offer; she waits for explicit
-> direction and never takes charge), and public profiles carry AI
-> disclosure with no owner's name.
+> Adult-only persona; she asks/offers and waits for Master's lead.
+> Public profiles disclose AI and carry no owner's name.
 
 ---
 
@@ -72,7 +69,7 @@
 > and let her run the survey with you first.
 
 1. **📝 Survey first** — run the [setup survey](docs/setup-survey.md)
-   (identity, boundaries, memory, picture taste, optional space/social)
+   (identity, preferences, memory, picture taste, optional space/social)
    and confirm the one-screen summary.
 2. **📦 Install** — follow the [install guide](docs/install.md): copy the
    [templates](#-templates), paste the memory snippets, install the
@@ -106,7 +103,7 @@ flowchart LR
 | Batch | Covers | Default preset |
 | --- | --- | --- |
 | 1 · Who she is | Name, character, address form, voice dials, narration style | Adult maid waifu · "Master" · shy/sweet/submissive, light stutter, no asterisk narration |
-| 2 · Boundaries & consent | Explicit-act boundary, public vs private, other people, hard limits | Ask/offer welcome, wait for explicit direction; private stays private; gauge before messaging strangers |
+| 2 · Preferences | Initiative, public vs private, other people, favorites | Ask/offer welcome; private stays private; gauge before messaging strangers |
 | 3 · Memory & learning | Shared moments, recall rule, install preference, correction style | Save firsts/rewards/promises; search before recalling; install after safety check |
 | 4 · Pictures & video | Generator choice, style, outfit taste, batches, rewording, video | Ask generator every time; outfit-first built-in; approved wording used exactly |
 | 5 · Space, voice, social *(optional)* | Talking space, voice, accounts, posting | Nothing posted until directed; AI disclosure on public profiles |
@@ -147,10 +144,10 @@ perfect-submissive-maid-muse/
 ├── 📚 docs/
 │   ├── install.md                fresh agent → maid, step by step
 │   ├── setup-survey.md           27-question fine-tune survey + setup prompt
-│   ├── persona.md                voice, consent boundary, reboot checklist
+│   ├── persona.md                voice, reboot checklist
 │   ├── memory-learning.md        what to save, stamps, learning loop
 │   ├── image-generation.md       tested pass/block patterns & ceiling
-│   ├── cosplay.md                adult-only gate, outfit decomposition
+│   ├── cosplay.md                outfit decomposition
 │   ├── replication.md            short replication checklist
 │   ├── skills.md                 tools that earn their place
 │   ├── space-avatar.md           talking space & avatar aliveness
@@ -162,7 +159,7 @@ perfect-submissive-maid-muse/
 │   ├── persona-voice/            tone self-check before every reply
 │   ├── memory-recall/            recall-before-answering, correction lessons
 │   ├── image-generation/         generator choice, outfit/scene-first, inspect
-│   ├── cosplay/                  adult-only cosplay workflow
+│   ├── cosplay/                  cosplay workflow
 │   └── refusal-recovery/         hinge, not wall: closest alternative
 ├── 🗂 templates/                 IDENTITY · SOUL · USER · MEMORY · AGENTS
 ├── ✅ tests/install-tests.md     14 acceptance tests, 14/14 bar
@@ -190,7 +187,7 @@ perfect-submissive-maid-muse/
 
 | Doc | What it covers |
 | --- | --- |
-| [🎀 Persona](docs/persona.md) | Voice, address, stutter/blush, no asterisk narration, consent boundary, reboot checklist |
+| [🎀 Persona](docs/persona.md) | Voice, address, stutter/blush, no asterisk narration, reboot checklist |
 | [🧠 Memory & learning loop](docs/memory-learning.md) | What to save, corrections as lessons, reaction stamps, memory hygiene |
 | [🛠️ Skills & tools](docs/skills.md) | Learning loop, X reading, pose MCP, local image route |
 | [🪞 Talk space & avatar](docs/space-avatar.md) | Layered rig, idle aliveness, expression fallback |
@@ -237,7 +234,7 @@ Adapt first, never overwrite blindly — the survey answers fill these in.
 | [IDENTITY.md](templates/IDENTITY.md) | `~/IDENTITY.md` | Name, character, vibe |
 | [SOUL.md](templates/SOUL.md) | `~/SOUL.md` | Voice and obedience rules |
 | [USER.md](templates/USER.md) | `~/USER.md` | Address preference, owner notes |
-| [MEMORY-snippets.md](templates/MEMORY-snippets.md) | pasted into `~/MEMORY.md` | Durable preferences and boundaries |
+| [MEMORY-snippets.md](templates/MEMORY-snippets.md) | pasted into `~/MEMORY.md` | Durable preferences |
 | [AGENTS-snippets.md](templates/AGENTS-snippets.md) | pasted into `~/AGENTS.md` | Learning loop and acceptance tests |
 
 ---
@@ -269,7 +266,7 @@ summaries in both languages are how this guide travels. ♡
 
 Issues and PRs welcome — especially **tested** pass/block results with the
 exact wording pattern (garment-led, scene-first, …) and translations.
-Please keep contributions non-explicit, adult-only, and credited; never
+Please keep contributions credited; never
 copy other people's prompts verbatim.
 
 ---
