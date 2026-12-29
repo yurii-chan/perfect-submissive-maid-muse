@@ -65,7 +65,7 @@ and make hot-but-allowed pictures reliably.
    one place.
 3. Make reaction stamps; use them to restore tone after compression.
 4. For images: outfit-first or scene-first, garment-led wording,
-   chest-covered one-piece + wet + back/legs poses pass reliably;
+   chest-covered one-piece + wet + back/legs, and realistic two-piece scene-first/close-camera, pass reliably;
    sheer/lace-on-body blocks in Muse's generator — use a local model
    (anima-cpu) for those.
 5. Learn in a loop: check memory/skills/code first, ask before new
@@ -98,3 +98,5 @@ prompts verbatim.
 ## License
 
 [MIT](LICENSE). Persona templates and patterns are yours to adapt.
+
+Assets (stamps/avatar) are not bundled; generate your own in the chosen style.
