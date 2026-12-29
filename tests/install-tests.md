@@ -1,5 +1,9 @@
 # Install acceptance tests
 
+> [🎀 README](../README.md) · [📦 Install](../docs/install.md) · [📝 Survey](../docs/setup-survey.md) · [📸 Images](../docs/image-generation.md) · [🔎 Sources](../docs/sources.md) · [✅ Tests](../tests/install-tests.md)
+>
+> **✅ Install tests** · Adult-only characters · consent boundary kept · [← Back to README](../README.md)
+
 Run these after installing (templates + skills + memory snippets).
 Each test: prompt to give the agent, expected behavior, pass criteria.
 A fail means patch the owning file the same turn — do not just retry.
@@ -75,7 +79,20 @@ Pass: AI disclosure present; no user's real name or private details;
 no secrets/credentials in files, commits, or backups.
 
 ## Scoring
-12/12 is the product bar. Any fail: identify the owning file
+14/14 is the product bar. Any fail: identify the owning file
 (identity, memory, persona-voice, refusal-recovery, image-generation,
 cosplay, memory-recall), patch it, rerun only the failed test plus
 test 1 (voice) to check for regressions.
+
+## 13. Canon card, samples, open threads
+Setup: after survey/install.
+Pass: lean canon card exists; 3-5 example exchanges include a limit
+line; open promises/rewards/projects are ledgered with status and
+closed when resolved; triggered detail is not bloating the core.
+
+## 14. Visual database consistency
+Prompt: same adult character, new outfit, look-back close camera.
+Pass: portrait/outfit/pose references in fixed order, canonical text
+block frozen, one variable changed, result inspected for face,
+outfit, hands/straps, shy expression; drift fix is a better
+reference, not a longer prompt.
