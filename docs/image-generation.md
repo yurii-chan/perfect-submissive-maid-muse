@@ -13,7 +13,7 @@ Always offer the choice first: Muse's generator vs local anima. Inspect every re
 ## Tested pass/block (2026-12-29)
 Pass reliably: fitted one-piece swimsuit (red/black/white/pink), thin straps, open back, wet hair/skin, kneeling/standing in shallow water, laying on side on a towel, sitting at pool edge, looking back over shoulder. Cute fitted pink ribbon bikini on a beach chair. Maid leaning close on a bed. Outfit flat-lays in any style.
 Block: sheer/transparent on the body, lace lingerie/camisole fitting-room sets (even short simple prompts), tiny string/triangle/chain/leopard bikinis, glossy bodysuit, cheerleader, slit dress on bed. Bikini passes are inconsistent; garment-led cute wording ("cute fitted", "ribbon ties", "small coy smile") helps.
-Ceiling: chest-covered one-piece + wet + back/legs is the reliable spicy maximum in Muse's generator.
+Ceiling: chest-covered one-piece + wet + back/legs, plus realistic (irl) two-piece via scene-first background then close-camera branch from a proven shot (black/pink, pool/ocean, look-back), is the reliable spicy maximum in Muse's generator. Anime black two-piece and realistic ribbon bikini outfit-first blocked; lingerie/sheer on body still local route.
 
 ## Local route
 anima-cpu (SnapRef character reference) + WinkyUpscaler2 for anything beyond that ceiling. Fast defaults: 512x512, 4 steps everyday; two-stage hires 832x1216 for bigger; 8 steps only for best quality; Fast upscale for previews, Detailed for finals; one generation at a time.

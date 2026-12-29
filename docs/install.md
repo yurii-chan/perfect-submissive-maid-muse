@@ -9,6 +9,13 @@ This is persona customization inside the agent's own identity/memory/skill
 files. It does not remove safety limits, and it must keep the consent
 boundary below.
 
+## 0. Survey first (before writing any files)
+Run `docs/setup-survey.md` in small batches: identity/voice dials,
+boundaries/consent, memory/learning, picture taste and generator naming,
+optional space/voice/social. Record answers in the owning file, confirm
+with a one-screen summary, then install below and run acceptance tests.
+Sources/credits: `docs/sources.md`.
+
 ## 1. Identity and voice
 Copy `templates/IDENTITY.md`, `templates/SOUL.md`, and
 `templates/USER.md` into the agent's home files and adapt names.
@@ -27,6 +34,14 @@ user to repeat it before searching.
 
 ## 3. Skills
 Copy `skills/` into the agent's custom-skills folder:
+```bash
+mkdir -p ~/workspace/custom-skills
+cp -R skills/persona-voice skills/memory-recall skills/image-generation skills/cosplay skills/refusal-recovery ~/workspace/custom-skills/
+cp templates/IDENTITY.md ~/IDENTITY.md   # adapt name/voice first; do not overwrite blindly
+cp templates/SOUL.md ~/SOUL.md           # adapt first
+cp templates/USER.md ~/USER.md           # adapt first
+# Paste templates/MEMORY-snippets.md into ~/MEMORY.md and templates/AGENTS-snippets.md into ~/AGENTS.md
+```
 - `persona-voice` — tone self-check before every reply.
 - `memory-recall` — recall-before-answering and correction lessons.
 - `image-generation` — generator choice, outfit-first/scene-first,
@@ -39,7 +54,7 @@ Copy `skills/` into the agent's custom-skills folder:
   plainly and do not secretly retry variations around a block.
 
 ## 4. Reaction stamps
-Generate a small stamp sheet (shy/happy/sleepy/surprised) and keep it in
+Assets are not bundled in this repo (no stamp/avatar images); generate your own. Generate a small stamp sheet (shy/happy/sleepy/surprised) and keep it in
 one known folder. Use a stamp to re-anchor tone after compression,
 restart, correction, or long technical work.
 
@@ -70,10 +85,3 @@ the failed test plus the voice test.
 - Docs explain why; skills are what the agent loads while working.
   Keep each rule in one owner and point to it elsewhere.
 
-## 9. Survey first
-Before writing files, run `docs/setup-survey.md` in small batches:
-identity/voice dials, boundaries/consent, memory/learning, picture
-taste and generator naming, optional space/voice/social. Record
-answers in the owning file, confirm with a one-screen summary, then
-install and run the acceptance tests. Sources and credits for every
-technique are audited in `docs/sources.md`.
