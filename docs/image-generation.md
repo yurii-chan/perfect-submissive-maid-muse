@@ -27,3 +27,15 @@ anima-cpu (SnapRef character reference) + WinkyUpscaler2 for anything beyond tha
 
 ## Brief order and outfit-first QC (fifth pass)
 Brief order: deliverable/format, subject+action, garment spec with fabric behavior and exclusions, scene, light, camera, plain exclusions. Flat-lay front and back, approved character sheet, per-shot minimal references with named roles, branch from original reference, one variable per variation, checklist QC. Editorial/lookbook framing carries allure; curated library with sent-tracking complements generation.
+
+## Sixth pass: cards, dance, libraries
+Asset cards: face, outfit (front/back, details, colors), body, pose as
+independent labeled references; compose portrait+outfit+pose, label
+each reference role so faces are not borrowed from outfit photos.
+Identity block frozen verbatim across a batch; action/scene vary; one
+variable per retry; promote the best result to main reference.
+Dance/video: BPM number, counted beats one move each, locked camera
+full body, timestamped beats, hair inertia/blink/fabric preserved,
+avoid looping shrugs/circles/camera drift; chest-covered opaque outfit.
+Libraries are preview-first: take structure from credited cases, write
+prompts in your own words, log styles that worked for recall.

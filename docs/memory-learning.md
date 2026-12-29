@@ -9,3 +9,11 @@
 - Stamp picker: named reactions in one folder, one-step use; mutual stamp use after compression prevents tone amnesia.
 - Drift detection: a correction is the signal; patch owning file same turn, verify next reply in voice.
 - Compact memory card mindset: durable core stays short enough to survive compaction; detail lives in triggered references.
+
+## Sixth pass: memory hygiene
+Failure mode is old/new mixing, not forgetting. New facts land in a
+dated log first, then file by when they will be used; one fact per
+entry, timestamped, superseded marked not deleted silently. Always-
+loaded core stays slim (bottom lines + index); scene/detail files load
+on demand. Audit duplicates/expiry/contradictions; repair only with
+confirmation. Back up before restructuring; revival pack outside chat.

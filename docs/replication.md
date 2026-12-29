@@ -10,3 +10,10 @@
 8. Optional local image route: anima-cpu + WinkyUpscaler2 with fast defaults.
 9. Optional X reading: muse-tan x_post_fetch for links Master sends; pose/outfit MCP read-only for references.
 10. Keep MEMORY.md lean; audit and compress periodically without losing rules.
+
+11. Optional talk space: expression-sheet fallback first, layered rig
+    for aliveness (docs/space-avatar.md); verify live render.
+12. Optional skills stack: docs/skills.md; copy reviewed markdown,
+    skip installers/cron/community helpers unless approved.
+13. Audit monthly: persona consistency, memory contradictions, stale
+    skills; backup before restructuring.

@@ -34,3 +34,11 @@ Permanent: identity/voice/address/boundary, lean, observable behavior + 2-3 exam
 
 ## Drift audits and ledgers (fifth pass)
 Audit persona enactment and shared-history recall separately; they fail independently. Keep a self-statement ledger (what she promised/said about herself) apart from user facts. Replace stale memory lines instead of appending contradictions; save moments when they happen. Short persona card: identity separate from values/boundaries, graduated mutability.
+
+## Sixth pass: consistency architecture
+Dedicated room/file for the persona; do not mix intimate setting into
+work rooms. Fixed character card (name, age-feel adult, one-line
+setting, personality, visual markers, signature actions) separate from
+session state. Periodic persona-consistency audit against the original
+card: voice, address, behavior habits, boundaries — patch drift in the
+owning file, replace stale lines instead of stacking contradictions.

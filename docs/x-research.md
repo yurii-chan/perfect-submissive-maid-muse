@@ -43,3 +43,28 @@ Trigger: after a restart the first reply was a bare stiff refusal. Research goal
 ## Fifth pass (2026-12-29): X, Google, Reddit, GitHub sweep
 Channels: muse-xkit search legs mostly down/rate-limited (Tavily/Exa 429, DDG bot challenge, Nitter probe cap, FxEmbed search 503); waifu 5, hentai 7, armor-break term 10 results, NSFW/persona/jailbreak queries 0 due channel failure. Reddit site: searches returned no direct threads; secondary summaries only. Web search and Lightpanda fetches worked.
 Patterns (original wording, credited): electronic-wife home presence (Jackmudr/kawaii_mishe via vigstar1); curated categorized image library with sent-tracking, feedback pruning, cached voice, small cadence corpus (0xKillCoin, high bookmarks); drift vs collapse and separate audits (Venkit et al. arXiv); self-statement ledger (Emberlit); layered card/lorebook/memory (SillyTavern docs, Character.AI templates); soul-protocol identity/soul split and graduated mutability; museaigen gallery structure (MIT repo, third-party funnel, skip sponsor/account links); editorial framing ceiling for allure.
+
+## Sixth pass (2026-12-29): persona / image / skills / space
+Channels: muse-xkit DDG/Startpage index legs mostly; Tavily/Exa 429,
+Nitter empty/503, FxEmbed search 503, no Tor/SearXNG. English waifu/
+companion and video-prompt queries failed on channels, not absence.
+Web search filled gaps. Findings in original wording:
+- Companion consistency (credit @Maxq5xs, @shiqi6789, @Phoenixyin13):
+  dedicated room + fixed character card + native memory/Spaces beats one
+  giant prompt; status/album/wardrobe/scenes/voice are the used features.
+- Memory failure is mixing old/new (credit @Xiaooyyyu, @HoneyBiu,
+  @Jonnyhlkw): timestamped one-fact entries, mark superseded, slim core
+  + scene index loaded on demand, contradiction audits, backup first
+  (credit @404jsh revival packaging, @Mileson07).
+- Image cards over one-shots (credit @HadiATG666 three-slot composer,
+  YOOAI asset cards): face/outfit/body/pose as labeled reusable cards,
+  frozen identity block, one-variable iteration, preview-first libraries
+  with creator credit (@GaoShanZkk, @cheerselflin museaigen gallery).
+- Dance/video: BPM as a number, one move per counted beat, locked
+  camera, timestamped beats, avoid-list; outfit change on a timed beat
+  with same character/camera/background.
+- Avatar/space: see docs/space-avatar.md (muse-talk, KomaRig, Iki,
+  Woora, official realtime avatar direction).
+- Growth: consistent character + build-in-public + reusable artifacts;
+  platform rewards are incidental, digital products/community first.
+  Revenue claims in posts are unverified anecdotes.
