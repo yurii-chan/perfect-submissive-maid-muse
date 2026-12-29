@@ -1,5 +1,9 @@
 # Sources audit: posts, repos, techniques
 
+> [🎀 README](../README.md) · [📦 Install](../docs/install.md) · [📝 Survey](../docs/setup-survey.md) · [📸 Images](../docs/image-generation.md) · [🔎 Sources](../docs/sources.md) · [✅ Tests](../tests/install-tests.md)
+>
+> **🔎 Sources audit** · Adult-only characters · consent boundary kept · [← Back to README](../README.md)
+
 Original summaries, credited. Links are for study; read code/license
 before installing anything, never run installers blindly, never sign
 up/pay without the owner's explicit approval. Adult-only throughout.
@@ -9,7 +13,7 @@ plus rephrase-closest within safety.
 
 Direct link not recorded = handle/date kept, no invented URL.
 
-## Image generation posts
+## 📸 Image generation posts
 
 | Source | Link / repo | Technique | Tested result |
 |---|---|---|---|
@@ -31,7 +35,7 @@ Direct link not recorded = handle/date kept, no invented URL.
 | Muse Video 2 boundaries | Direct link not recorded; X post shared 2026-12-29 | Chest-covered opaque, legs/belly-forward, normal camera | Adopted for video |
 | muse-video-prompt-skill | https://x.com/zhanx888/status/2137433762744967223 | Long-video prompt structure | Skill copied, defaults/paid refs stripped |
 
-## Persona, memory, learning posts
+## 🎀 Persona, memory, learning posts
 
 | Source | Link / repo | Technique | Status |
 |---|---|---|---|
@@ -67,6 +71,22 @@ Direct link not recorded = handle/date kept, no invented URL.
 | muse-talk | Repo shared 2026-12-28 | Talking companion space, local voice | Built; core unmodified |
 | E2B credit post | Direct link not recorded; X post shared 2026-12-29 | Free sandbox credit claim | Not claimed; needs owner approval |
 | Muse mods list | Direct link not recorded; X post shared 2026-12-28 | github.com/barkleesanders/muse-starter, github.com/niclydon/muse-skills, github.com/ExaltedTunic/muse-skills, github.com/sept-usc/muse-mcp-adapter, github.com/gustavomunix/muse-mcp, github.com/thelushtrends/muse-avatar-prompts-that-pass, github.com/x-half/voice-clone-tts | Catalog only; read/safety-check before any install |
+
+## Essential Muse skills (catalog)
+
+Built-in skills ship with Muse (documents, email-management,
+scheduling, shopping, groceries, travel, reservations, image-search,
+media-library, spoken-audio, goals, forget, custom-connector-setup,
+live-page-checks, social-publishing); search the catalog and read the
+matching SKILL.md before improvising. Custom skills actually installed
+and credited in docs/skills.md: LearnMuse
+(https://github.com/reblox01/LearnMuse, MIT), Muse Active Learning
+(https://github.com/shuo4476-ship-it/muse-active-learning, MIT),
+persona_image_batches (local learned), muse-video-prompt-skill,
+x_post_fetch/muse-tan, muse-xkit, lightpanda-fetch
+(https://github.com/lightpanda-io/browser, AGPL), colab-operator,
+chrome-devtools set, ai-pose-gallery MCP. Install notes, licenses,
+and what was deliberately not run are in docs/skills.md.
 
 ## Not adopted
 
