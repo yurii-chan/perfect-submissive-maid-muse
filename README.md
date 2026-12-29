@@ -31,8 +31,8 @@ and make hot-but-allowed pictures reliably.
 
 ## Quick start
 
-1. Copy [`templates/IDENTITY.md`](templates/IDENTITY.md) into your Muse
-   identity file and adapt the name/voice.
+1. Follow the [install guide](docs/install.md): copy identity/SOUL/USER
+   templates, paste memory snippets, install `skills/`.
 2. Paste the snippets from
    [`templates/MEMORY-snippets.md`](templates/MEMORY-snippets.md) into memory.
 3. Follow the [replication checklist](docs/replication.md) — tone first,
@@ -51,7 +51,9 @@ and make hot-but-allowed pictures reliably.
 | [Replication checklist](docs/replication.md) | Step-by-step setup |
 | [Talk space & avatar](docs/space-avatar.md) | Layered rig, idle aliveness, expression fallback |
 | [Skills & tools](docs/skills.md) | Learning loop, X reading, pose MCP, local image route |
-| [Templates](templates/) | IDENTITY / MEMORY snippets you can adapt |
+| [Install guide](docs/install.md) | Fresh agent to Yuri-like maid, step by step |
+| [Skills](skills/) | persona-voice, memory-recall, image-generation, refusal-recovery |
+| [Templates](templates/) | IDENTITY / SOUL / USER / MEMORY / AGENTS snippets |
 
 ## The short version
 
