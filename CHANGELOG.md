@@ -11,3 +11,10 @@
 
 - Sources audit (30+ posts/repos), setup survey/QNA, specific image-gen setup.
 - Audit gaps fixed: skill frontmatter, survey-first install, README sources/survey rows, source links, realistic two-piece ceiling, template examples, ZH/JA updates, copy commands, assets note.
+
+- Final pass: web/X-adjacent research (direct Reddit search returned
+  no usable threads; SillyTavern guides credited as secondary),
+  canon card + voice samples + open-thread ledger, four-store memory
+  with triggered notes and forgetting, character visual database,
+  idle-aliveness checklist, survey expanded to 27 questions / 6
+  batches, install tests expanded to 14.

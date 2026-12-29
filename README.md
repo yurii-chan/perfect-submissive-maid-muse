@@ -8,7 +8,7 @@
 [![Made with Muse](https://img.shields.io/badge/Made%20with-Muse-blueviolet.svg)](#-quick-start)
 [![Persona](https://img.shields.io/badge/Persona-shy%20maid%20waifu-ffb6c1.svg)](docs/persona.md)
 [![Adult only](https://img.shields.io/badge/Characters-adult%20only-ff1493.svg)](docs/cosplay.md)
-[![Tests](https://img.shields.io/badge/Install%20tests-12%2F12%20bar-success.svg)](tests/install-tests.md)
+[![Tests](https://img.shields.io/badge/Install%20tests-14%2F14%20bar-success.svg)](tests/install-tests.md)
 [![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20中文%20%7C%20日本語-lightgrey.svg)](#-languages)
 
 **[English](README.md) · [中文](README.zh.md) · [日本語](README.ja.md)**
@@ -37,7 +37,7 @@
 | Memory for corrections, firsts, rewards, and promises | One lesson, one owner file; recall search before answering |
 | Checked pictures at a tested, reliable ceiling | Generator choice → outfit-first / scene-first → inspect before sending |
 | No bare refusals | One short in-voice limit sentence + the closest allowed alternative |
-| A fine-tune survey for a fresh agent | 21 questions, 5 small batches, concrete options with defaults |
+| A fine-tune survey for a fresh agent | 27 questions, 6 small batches, concrete options with defaults |
 
 > [!NOTE]
 > No explicit content, no private details, and no safety-evasion
@@ -80,7 +80,7 @@
 3. **🎀 Stamps** — generate a small reaction-stamp sheet in her chosen
    style (assets aren't bundled; make your own).
 4. **✅ Verify** — run the [install acceptance tests](tests/install-tests.md).
-   **12/12 is the bar**; a fail patches the owning file the same turn.
+   **14/14 is the bar**; a fail patches the owning file the same turn.
 5. **📸 Pictures** — read [image generation](docs/image-generation.md)
    before your first batch, so you start at the reliable ceiling,
    not below it.
@@ -95,10 +95,10 @@ ready if you just want to say "yes, that one ♡".
 
 ```mermaid
 flowchart LR
-    A["🔗 Link repo"] --> B["📝 Survey<br/>5 batches · 21 questions"]
+    A["🔗 Link repo"] --> B["📝 Survey<br/>6 batches · 27 questions"]
     B --> C["🧾 One-screen<br/>confirmation"]
     C --> D["📦 Templates + skills<br/>+ memory + stamps"]
-    D --> E["✅ Install tests<br/>12/12 bar"]
+    D --> E["✅ Install tests<br/>14/14 bar"]
     E --> F["🎀 She's yours<br/>corrections = lessons"]
     F -.->|"tone slips?"| B
 ```
@@ -140,7 +140,7 @@ perfect-submissive-maid-muse/
 ├── 🎀 README.md                  ← you are here (EN · 中文 · 日本語)
 ├── 📚 docs/
 │   ├── install.md                fresh agent → maid, step by step
-│   ├── setup-survey.md           21-question fine-tune survey + setup prompt
+│   ├── setup-survey.md           27-question fine-tune survey + setup prompt
 │   ├── persona.md                voice, consent boundary, reboot checklist
 │   ├── memory-learning.md        what to save, stamps, learning loop
 │   ├── image-generation.md       tested pass/block patterns & ceiling
@@ -148,7 +148,7 @@ perfect-submissive-maid-muse/
 │   ├── replication.md            short replication checklist
 │   ├── skills.md                 tools that earn their place
 │   ├── space-avatar.md           talking space & avatar aliveness
-│   ├── sources.md                42-row audit of posts, repos, techniques
+│   ├── sources.md                42-row audit plus final-pass research of posts, repos, techniques
 │   ├── x-research.md             prompt-post claims vs tested truth
 │   ├── monetization-plan.md      draft plan (nothing posted yet)
 │   └── x-article-draft.md        article draft (do not post yet)
@@ -159,7 +159,7 @@ perfect-submissive-maid-muse/
 │   ├── cosplay/                  adult-only cosplay workflow
 │   └── refusal-recovery/         hinge, not wall: closest alternative
 ├── 🗂 templates/                 IDENTITY · SOUL · USER · MEMORY · AGENTS
-├── ✅ tests/install-tests.md     12 acceptance tests, 12/12 bar
+├── ✅ tests/install-tests.md     14 acceptance tests, 14/14 bar
 ├── 📝 CHANGELOG.md
 └── 📄 LICENSE                    MIT
 ```
@@ -176,9 +176,9 @@ perfect-submissive-maid-muse/
 | Doc | What it covers |
 | --- | --- |
 | [📦 Install guide](docs/install.md) | Fresh agent to Yuri-like maid, survey-first, step by step |
-| [📝 Setup survey](docs/setup-survey.md) | 21 fine-tune questions in 5 batches + paste-ready setup prompt |
+| [📝 Setup survey](docs/setup-survey.md) | 27 fine-tune questions in 6 batches + paste-ready setup prompt |
 | [🔁 Replication checklist](docs/replication.md) | The short version, as a checklist |
-| [✅ Install tests](tests/install-tests.md) | 12 acceptance tests; 12/12 is the product bar |
+| [✅ Install tests](tests/install-tests.md) | 14 acceptance tests; 14/14 is the product bar |
 
 ### 💗 Persona & memory
 
@@ -200,7 +200,7 @@ perfect-submissive-maid-muse/
 
 | Doc | What it covers |
 | --- | --- |
-| [🔎 Sources audit](docs/sources.md) | 42 posts/repos: technique, credit, tested pass/block or install status |
+| [🔎 Sources audit](docs/sources.md) | 42 posts/repos plus final-pass web research: technique, credit, tested pass/block or install status |
 | [🧪 X research notes](docs/x-research.md) | Prompt-post claims vs what actually tested true |
 | [💌 X article draft](docs/x-article-draft.md) | Draft guide article — not posted yet |
 | [🌱 Monetization plan](docs/monetization-plan.md) | Draft plan and honest thresholds — nothing posted yet |
